@@ -150,19 +150,21 @@ button{
 <h1>🌍 World Countries Information</h1>
 <h3>World Explorer Pro Max - Created by SAIM</h3>
 </div>
-<div style="text-align:center; margin-top:10px;">
-  <button onclick="installApp()" style="
-    padding:8px 14px;
-    font-size:14px;
-    border-radius:20px;
+<div style="text-align:center;margin-top:15px;">
+  <button id="installBtn" onclick="installApp()" style="
+    padding:12px 24px;
+    font-size:16px;
+    border-radius:25px;
     border:none;
-    background:linear-gradient(90deg,#22c55e,#16a34a);
+    background:linear-gradient(90deg,#22c55e,#15803d);
     color:white;
     cursor:pointer;
-    width:auto;
+    font-weight:bold;
+    box-shadow:0 4px 15px rgba(34,197,94,.4);
   ">
-    ⬇ Download App
+    ⬇ Install World Explorer App
   </button>
+  <p id="installStatus" style="font-size:13px;"></p>
 </div>
   <div style="max-width:900px;margin:20px auto;padding:15px;text-align:center;">
 <h2>World Countries Information</h2>
@@ -888,34 +890,48 @@ saimhan7865@gmail.com
 <script>
 let deferredPrompt;
 
-window.addEventListener('beforeinstallprompt', (e) => {
-  e.preventDefault();
-  deferredPrompt = e;
+const installBtn = document.getElementById("installBtn");
+const installStatus = document.getElementById("installStatus");
+
+window.addEventListener("beforeinstallprompt", (event) => {
+    event.preventDefault();
+
+    deferredPrompt = event;
+
+    installBtn.style.display = "inline-block";
+    installStatus.textContent = "Ready to install!";
 });
 
-function installApp() {
-  if (deferredPrompt) {
-    deferredPrompt.prompt();
-  } else {
-    alert("Open in Chrome to install app");
-  }
+async function installApp() {
+
+    if (deferredPrompt) {
+
+        deferredPrompt.prompt();
+
+        const result = await deferredPrompt.userChoice;
+
+        if (result.outcome === "accepted") {
+            installStatus.textContent = "App installation accepted!";
+        } else {
+            installStatus.textContent = "Installation cancelled.";
+        }
+
+        deferredPrompt = null;
+
+    } else {
+
+        installStatus.textContent =
+        "Use Chrome menu ⋮ and select Install app or Add to Home Screen.";
+
+    }
 }
+
+window.addEventListener("appinstalled", () => {
+    installStatus.textContent = "World Explorer installed successfully!";
+    installBtn.style.display = "none";
+});
 </script>
-
-  <!-- Login and Signup Section -->
-<section id="auth-section" style="
-  max-width: 400px;
-  margin: 40px auto;
-  padding: 25px;
-  background: #f4f7fb;
-  border-radius: 12px;
-  font-family: Arial, sans-serif;
-  text-align: center;
-">
-  <h2>World Explorer Pro Max</h2>
-  <h3>Login / Create Account</h3>
-
-  <input id="auth-name" type="text"
+  uth-name" type="text"
     placeholder="Your name (signup only)"
     style="width:90%;padding:12px;margin:8px 0;">
 
