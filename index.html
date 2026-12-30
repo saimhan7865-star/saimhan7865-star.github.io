@@ -2,19 +2,52 @@
 <html>
 <head>
 
-<title>World Countries Information | Flags, Capital, Population | Free Atlas</title>
+<title>World Countries: Flags, Capitals, Population & Facts</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#22c55e">
   
 <meta name="google-site-verification" content="Vu-66JyhBELk0eU5zz4w0NNDkAi309q1rmQfJqQBIvM" />
-  <meta name="monetag" content="66ed1088ac32b68ee623255b85dfa874">
+<meta name="monetag" content="66ed1088ac32b68ee623255b85dfa874">
 <link rel="icon" type="image/png" href="favicon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore world countries, capitals, population, languages and currencies. Free world atlas and geography learning website.">
+<meta name="description" content="Explore countries around the world with flags, capitals, population estimates, currencies, languages and geography facts. Discover useful country information with World Countries Information.">
 <meta name="keywords" content="world countries, flags, capitals, population, geography, atlas">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Saim">
+
+<!-- Canonical URL -->
+<link rel="canonical" href="https://saimhan7865-star.github.io/">
+
+<!-- Open Graph SEO -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="World Countries Information | World Explorer">
+<meta property="og:description" content="Explore countries worldwide, including flags, capitals, population, languages and currencies.">
+<meta property="og:url" content="https://saimhan7865-star.github.io/">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg">
+
+<!-- Twitter SEO -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="World Countries Information">
+<meta name="twitter:description" content="Explore countries, flags, capitals, population and geography.">
+<meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg">
+
+<!-- Language -->
+<meta http-equiv="content-language" content="en">
+
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "World Countries Information",
+  "url": "https://saimhan7865-star.github.io/",
+  "description": "Explore world countries, capitals, flags, population, languages and currencies.",
+  "inLanguage": "en"
+}
+</script>
+
+  
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3718257509600889"
      crossorigin="anonymous"></script>
 <!-- Google tag (gtag.js) -->
@@ -173,7 +206,6 @@ button{
 Explore countries around the world including their flags, capitals, population, languages and currencies. You can also compare countries and improve your geography knowledge.
 </p>
   </div>
-  </div>
 
 <!-- Homepage top -->
 <ins class="adsbygoogle"
@@ -186,7 +218,6 @@ Explore countries around the world including their flags, capitals, population, 
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 
-<div style="text-align:center; margin-top:10px;">
 <div style="text-align:center;margin-top:10px;">
   <button class="more-btn" onclick="openMore()">
     🎮 More Games & Quiz
@@ -517,7 +548,6 @@ We continue adding more useful information, improving existing articles, and mak
 </ul>
 
 </section>
-</div>
 
 <!-- Homepage top -->
 <ins class="adsbygoogle"
@@ -529,8 +559,6 @@ We continue adding more useful information, improving existing articles, and mak
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
-
-<div style="text-align:center; margin-top:10px;">
   
 
 <!-- MODAL -->
@@ -848,15 +876,179 @@ window.location.href = file + ".html";
 
 }
 </script>
-<footer style="background:#222;color:#fff;padding:30px 20px;margin-top:40px;text-align:center;">
 
-<h3 style="margin-top:0;">🌍 World Countries Information</h3>
+<!-- PWA INSTALL SCRIPT -->
+<script>
+let deferredPrompt;
 
-<p>
+const installBtn = document.getElementById("installBtn");
+const installStatus = document.getElementById("installStatus");
+
+window.addEventListener("beforeinstallprompt", (event) => {
+    event.preventDefault();
+    deferredPrompt = event;
+    installBtn.style.display = "inline-block";
+    installStatus.textContent = "Ready to install!";
+});
+
+async function installApp() {
+    if (deferredPrompt) {
+        deferredPrompt.prompt();
+        const result = await deferredPrompt.userChoice;
+
+        installStatus.textContent =
+            result.outcome === "accepted"
+            ? "App installation accepted!"
+            : "Installation cancelled.";
+
+        deferredPrompt = null;
+    } else {
+        installStatus.textContent =
+        "Use Chrome menu ⋮ and select Install app or Add to Home Screen.";
+    }
+}
+
+window.addEventListener("appinstalled", () => {
+    installStatus.textContent = "World Explorer installed successfully!";
+    installBtn.style.display = "none";
+});
+</script>
+
+<!-- CONTACT FORM -->
+<div style="
+max-width:600px;
+margin:50px auto 30px;
+padding:28px;
+background:linear-gradient(135deg,#071b36,#123b57,#075b59);
+border:1px solid #00e5ff;
+border-radius:20px;
+box-shadow:0 8px 30px rgba(0,229,255,.2);
+font-family:Arial,sans-serif;
+">
+
+<h2 style="
+text-align:center;
+color:#00e5ff;
+font-size:30px;
+margin-top:0;
+">
+📩 Contact Us
+</h2>
+
+<p style="text-align:center;color:#fff;line-height:1.6;">
+Have a question or suggestion? Send us a message!
+</p>
+
+<form id="contactForm">
+
+<input type="hidden" name="_subject"
+value="New Message from World Countries Information">
+
+<input type="hidden" name="_captcha" value="false">
+
+<label style="color:#fff;">Your Name</label>
+<input type="text" name="name"
+placeholder="Enter your name"
+required
+style="width:100%;box-sizing:border-box;padding:14px;margin:10px 0 18px;border-radius:10px;border:2px solid #00e5ff;">
+
+<label style="color:#fff;">Your Email</label>
+<input type="email" name="email"
+placeholder="Enter your email"
+required
+style="width:100%;box-sizing:border-box;padding:14px;margin:10px 0 18px;border-radius:10px;border:2px solid #00e5ff;">
+
+<label style="color:#fff;">Your Message</label>
+<textarea name="message"
+placeholder="Write your message here..."
+rows="5"
+required
+style="width:100%;box-sizing:border-box;padding:14px;margin:10px 0 18px;border-radius:10px;border:2px solid #00e5ff;resize:vertical;"></textarea>
+
+<button id="sendBtn" type="submit"
+style="
+width:100%;
+padding:15px;
+background:linear-gradient(90deg,#00c6ff,#00e676);
+color:#06243a;
+border:none;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+">
+📨 Send Message
+</button>
+
+<p id="formStatus" style="text-align:center;color:white;"></p>
+
+</form>
+</div>
+
+<script>
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const sendBtn = document.getElementById("sendBtn");
+    const status = document.getElementById("formStatus");
+
+    sendBtn.disabled = true;
+    sendBtn.textContent = "Sending...";
+    status.textContent = "";
+
+    try {
+        const response = await fetch(
+            "https://formsubmit.co/ajax/saimhan7865@gmail.com",
+            {
+                method: "POST",
+                body: new FormData(contactForm),
+                headers: {
+                    "Accept": "application/json"
+                }
+            }
+        );
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+            alert("Message successfully sent to website owner!");
+            status.textContent = "✅ Your message has been sent successfully!";
+            contactForm.reset();
+        } else {
+            throw new Error("Message could not be sent.");
+        }
+
+    } catch (error) {
+        alert("Message sending failed. Please try again.");
+        status.textContent = "❌ Please check your internet and try again.";
+    } finally {
+        sendBtn.disabled = false;
+        sendBtn.textContent = "📨 Send Message";
+    }
+});
+</script>
+
+<!-- FOOTER -->
+<footer style="
+background:linear-gradient(135deg,#101820,#172f46);
+color:#fff;
+padding:35px 20px;
+margin-top:40px;
+text-align:center;
+border-top:3px solid #00e5ff;
+">
+
+<h3 style="color:#00e5ff;margin-top:0;">
+🌍 World Countries Information
+</h3>
+
+<p style="line-height:1.8;">
 Explore countries around the world with detailed information including capitals, population, flags, currencies, languages, geography, history, tourism, economy, education and much more.
 </p>
 
-<div style="margin:20px 0;line-height:2;">
+<div style="margin:20px 0;line-height:2.5;">
 
 <a href="about.html" style="color:#00e5ff;text-decoration:none;">About</a> |
 
@@ -870,8 +1062,7 @@ Explore countries around the world with detailed information including capitals,
 
 <a href="cookie-policy.html" style="color:#00e5ff;text-decoration:none;">Cookie Policy</a> |
 
-<a href="dmca.html" style="color:#00e5ff;text-decoration:none;">DMCA</a> 
-
+<a href="dmca.html" style="color:#00e5ff;text-decoration:none;">DMCA</a>
 
 </div>
 
@@ -887,187 +1078,7 @@ saimhan7865@gmail.com
 </p>
 
 </footer>
-<script>
-let deferredPrompt;
 
-const installBtn = document.getElementById("installBtn");
-const installStatus = document.getElementById("installStatus");
-
-window.addEventListener("beforeinstallprompt", (event) => {
-    event.preventDefault();
-
-    deferredPrompt = event;
-
-    installBtn.style.display = "inline-block";
-    installStatus.textContent = "Ready to install!";
-});
-
-async function installApp() {
-
-    if (deferredPrompt) {
-
-        deferredPrompt.prompt();
-
-        const result = await deferredPrompt.userChoice;
-
-        if (result.outcome === "accepted") {
-            installStatus.textContent = "App installation accepted!";
-        } else {
-            installStatus.textContent = "Installation cancelled.";
-        }
-
-        deferredPrompt = null;
-
-    } else {
-
-        installStatus.textContent =
-        "Use Chrome menu ⋮ and select Install app or Add to Home Screen.";
-
-    }
-}
-
-window.addEventListener("appinstalled", () => {
-    installStatus.textContent = "World Explorer installed successfully!";
-    installBtn.style.display = "none";
-});
-</script>
-  uth-name" type="text"
-    placeholder="Your name (signup only)"
-    style="width:90%;padding:12px;margin:8px 0;">
-
-  <input id="auth-email" type="email"
-    placeholder="Email address"
-    autocomplete="email"
-    style="width:90%;padding:12px;margin:8px 0;">
-
-  <input id="auth-password" type="password"
-    placeholder="Password (minimum 6 characters)"
-    autocomplete="current-password"
-    style="width:90%;padding:12px;margin:8px 0;">
-
-  <button id="signup-btn"
-    style="padding:12px 20px;margin:8px;cursor:pointer;">
-    Sign Up
-  </button>
-
-  <button id="login-btn"
-    style="padding:12px 20px;margin:8px;cursor:pointer;">
-    Login
-  </button>
-
-  <button id="logout-btn" hidden
-    style="padding:12px 20px;margin:8px;cursor:pointer;">
-    Logout
-  </button>
-
-  <p id="auth-message" role="status"></p>
-</section>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
-<script>
-const SUPABASE_URL = "https://rqmoohkmbpmqgtohxpag.supabase.co";
-
-const SUPABASE_KEY =
-  "sb_publishable_BaE7mt78HVqLRCw71QKieQ_fDzf2Opc";
-
-const client = supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_KEY
-);
-
-const message = document.getElementById("auth-message");
-
-document.getElementById("signup-btn").onclick = async () => {
-  const name = document.getElementById("auth-name").value.trim();
-  const email = document.getElementById("auth-email").value.trim();
-  const password = document.getElementById("auth-password").value;
-
-  if (!name || !email || password.length < 6) {
-    message.textContent =
-      "Enter your name, valid email and a password of at least 6 characters.";
-    return;
-  }
-
-  message.textContent = "Creating account...";
-
-  const { data, error } = await client.auth.signUp({
-    email,
-    password,
-    options: {
-      data: { display_name: name },
-      emailRedirectTo: "https://saimhan7865-star.github.io/"
-    }
-  });
-
-  if (error) {
-    message.textContent = error.message;
-  } else if (data.session) {
-    message.textContent = "Account created successfully!";
-    updateAuthUI(data.user);
-  } else {
-    message.textContent =
-      "Signup submitted! Check your email for a confirmation link.";
-  }
-};
-
-document.getElementById("login-btn").onclick = async () => {
-  const email = document.getElementById("auth-email").value.trim();
-  const password = document.getElementById("auth-password").value;
-
-  message.textContent = "Logging in...";
-
-  const { data, error } = await client.auth.signInWithPassword({
-    email,
-    password
-  });
-
-  if (error) {
-    message.textContent = error.message;
-  } else {
-    message.textContent = "Welcome back!";
-    updateAuthUI(data.user);
-  }
-};
-</script>
-  
-<!-- Contact Form -->
-<div style="max-width:400px;margin:30px auto;padding:20px;
-background:#fff;border-radius:12px;box-shadow:0 2px 10px #ccc;
-font-family:Arial,sans-serif;">
-
-  <h2 style="text-align:center;">Contact Us</h2>
-
-
-<form action="https://formsubmit.co/saimhan7865@gmail.com" method="POST">
-  
-<input type="hidden" name="_next" value="https://saimhan7865-star.github.io/">
-  
-
-    <input type="hidden" name="_subject"
-           value="New Message from World Explorer Pro Max">
-
-    <input type="hidden" name="_captcha" value="true">
-
-    <input type="hidden" name="_next"
-           value="https://saimhan7865-star.github.io/">
-
-    <label for="visitor-name">Name</label>
-    <input id="visitor-name" type="text" name="name"
-           placeholder="Enter your name" required
-           style="width:100%;box-sizing:border-box;padding:12px;margin:8px 0 15px;">
-
-    <label for="visitor-comment">Comment</label>
-    <textarea id="visitor-comment" name="comment"
-              placeholder="Write your comment here..." rows="5" required
-              style="width:100%;box-sizing:border-box;padding:12px;margin:8px 0 15px;"></textarea>
-
-    <button type="submit"
-            style="width:100%;padding:13px;background:#087bff;color:white;border:none;border-radius:8px;font-size:17px;cursor:pointer;">
-      Send
-    </button>
-
-  </form>
-</div>
 </body>
 </html>
+
